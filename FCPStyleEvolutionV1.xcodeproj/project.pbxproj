@@ -7,8 +7,18 @@
 	objects = {
 
 /* Begin PBXFileReference section */
-		0DB4117A2EDF9C590023100E /* FCPStyleEvolutionV1.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FCPStyleEvolutionV1.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0DB411962EDFAD6C0023100E /* FCPStyleEvolution.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = FCPStyleEvolution.app; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		0DB411A92EDFAD6D0023100E /* Exceptions for "FCP Style Project" folder in "FCPStyleEvolution" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 0DB411952EDFAD6C0023100E /* FCPStyleEvolution */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		0DB4117C2EDF9C590023100E /* FCPStyleEvolutionV1 */ = {
@@ -16,10 +26,18 @@
 			path = FCPStyleEvolutionV1;
 			sourceTree = "<group>";
 		};
+		0DB411972EDFAD6C0023100E /* FCP Style Project */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				0DB411A92EDFAD6D0023100E /* Exceptions for "FCP Style Project" folder in "FCPStyleEvolution" target */,
+			);
+			path = "FCP Style Project";
+			sourceTree = "<group>";
+		};
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		0DB411772EDF9C590023100E /* Frameworks */ = {
+		0DB411932EDFAD6C0023100E /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -33,6 +51,7 @@
 			isa = PBXGroup;
 			children = (
 				0DB4117C2EDF9C590023100E /* FCPStyleEvolutionV1 */,
+				0DB411972EDFAD6C0023100E /* FCP Style Project */,
 				0DB4117B2EDF9C590023100E /* Products */,
 			);
 			sourceTree = "<group>";
@@ -40,7 +59,7 @@
 		0DB4117B2EDF9C590023100E /* Products */ = {
 			isa = PBXGroup;
 			children = (
-				0DB4117A2EDF9C590023100E /* FCPStyleEvolutionV1.app */,
+				0DB411962EDFAD6C0023100E /* FCPStyleEvolution.app */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -48,26 +67,26 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
-		0DB411792EDF9C590023100E /* FCPStyleEvolutionV1 */ = {
+		0DB411952EDFAD6C0023100E /* FCPStyleEvolution */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 0DB4118F2EDF9C5A0023100E /* Build configuration list for PBXNativeTarget "FCPStyleEvolutionV1" */;
+			buildConfigurationList = 0DB411AA2EDFAD6D0023100E /* Build configuration list for PBXNativeTarget "FCPStyleEvolution" */;
 			buildPhases = (
-				0DB411762EDF9C590023100E /* Sources */,
-				0DB411772EDF9C590023100E /* Frameworks */,
-				0DB411782EDF9C590023100E /* Resources */,
+				0DB411922EDFAD6C0023100E /* Sources */,
+				0DB411932EDFAD6C0023100E /* Frameworks */,
+				0DB411942EDFAD6C0023100E /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
 			);
 			fileSystemSynchronizedGroups = (
-				0DB4117C2EDF9C590023100E /* FCPStyleEvolutionV1 */,
+				0DB411972EDFAD6C0023100E /* FCP Style Project */,
 			);
-			name = FCPStyleEvolutionV1;
+			name = FCPStyleEvolution;
 			packageProductDependencies = (
 			);
-			productName = FCPStyleEvolutionV1;
-			productReference = 0DB4117A2EDF9C590023100E /* FCPStyleEvolutionV1.app */;
+			productName = "FCP Style Project";
+			productReference = 0DB411962EDFAD6C0023100E /* FCPStyleEvolution.app */;
 			productType = "com.apple.product-type.application";
 		};
 /* End PBXNativeTarget section */
@@ -79,8 +98,9 @@
 				BuildIndependentTargetsInParallel = 1;
 				LastUpgradeCheck = 2610;
 				TargetAttributes = {
-					0DB411792EDF9C590023100E = {
+					0DB411952EDFAD6C0023100E = {
 						CreatedOnToolsVersion = 26.1.1;
+						LastSwiftMigration = 2610;
 					};
 				};
 			};
@@ -98,13 +118,13 @@
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				0DB411792EDF9C590023100E /* FCPStyleEvolutionV1 */,
+				0DB411952EDFAD6C0023100E /* FCPStyleEvolution */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		0DB411782EDF9C590023100E /* Resources */ = {
+		0DB411942EDFAD6C0023100E /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -114,7 +134,7 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		0DB411762EDF9C590023100E /* Sources */ = {
+		0DB411922EDFAD6C0023100E /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -241,19 +261,21 @@
 			};
 			name = Release;
 		};
-		0DB411902EDF9C5A0023100E /* Debug */ = {
+		0DB411AB2EDFAD6D0023100E /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8N2TVY9NM7;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "FCP Style Project/Info.plist";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -262,27 +284,31 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.marlhex.FCPStyleEvolutionV1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.marlhex.myeditproject.FCP-Style-Project";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 6.0;
 			};
 			name = Debug;
 		};
-		0DB411912EDF9C5A0023100E /* Release */ = {
+		0DB411AC2EDFAD6D0023100E /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
 				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
 				CODE_SIGN_STYLE = Automatic;
 				COMBINE_HIDPI_IMAGES = YES;
 				CURRENT_PROJECT_VERSION = 1;
 				DEVELOPMENT_TEAM = 8N2TVY9NM7;
 				ENABLE_APP_SANDBOX = YES;
 				ENABLE_HARDENED_RUNTIME = YES;
-				ENABLE_USER_SELECTED_FILES = readonly;
+				ENABLE_USER_SELECTED_FILES = readwrite;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = "FCP Style Project/Info.plist";
 				INFOPLIST_KEY_NSHumanReadableCopyright = "";
 				INFOPLIST_KEY_NSMainStoryboardFile = Main;
 				INFOPLIST_KEY_NSPrincipalClass = NSApplication;
@@ -291,11 +317,12 @@
 					"@executable_path/../Frameworks",
 				);
 				MARKETING_VERSION = 1.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.marlhex.FCPStyleEvolutionV1;
+				PRODUCT_BUNDLE_IDENTIFIER = "com.marlhex.myeditproject.FCP-Style-Project";
 				PRODUCT_NAME = "$(TARGET_NAME)";
 				REGISTER_APP_GROUPS = YES;
 				STRING_CATALOG_GENERATE_SYMBOLS = YES;
 				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 6.0;
 			};
 			name = Release;
 		};
@@ -311,11 +338,11 @@
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		0DB4118F2EDF9C5A0023100E /* Build configuration list for PBXNativeTarget "FCPStyleEvolutionV1" */ = {
+		0DB411AA2EDFAD6D0023100E /* Build configuration list for PBXNativeTarget "FCPStyleEvolution" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				0DB411902EDF9C5A0023100E /* Debug */,
-				0DB411912EDF9C5A0023100E /* Release */,
+				0DB411AB2EDFAD6D0023100E /* Debug */,
+				0DB411AC2EDFAD6D0023100E /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

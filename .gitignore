@@ -1,0 +1,52 @@
+# Xcode
+.DS_Store
+*/build/
+*.pbxuser
+*.mode1v3
+*.perspectivev3
+*.xcuserstate
+xcuserdata/
+DerivedData/
+
+# Xcode
+# Xcode
+#
+.DS_Store
+*/build/
+*.pbxuser
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+*.xcuserstate
+*.xcuserdatad/
+xcuserdata/
+*.moved-aside
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+
+# Swift Package Manager
+Packages/
+Package.resolved
+.build/
+
+# CocoaPods
+Pods/
+
+# Carthage
+Carthage/
+
+# fastlane
+fastlane/report.xml
+fastlane/Preview.html
+fastlane/screenshots/
+fastlane/test_output
+
+# Swift PM
+.build/
+Package.resolved
+
+# Our document packages (never commit giant projects)
+*.myeditproject/
